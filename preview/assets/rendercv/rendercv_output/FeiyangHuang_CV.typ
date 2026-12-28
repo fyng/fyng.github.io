@@ -247,7 +247,7 @@
   ],
 )
 
-== Preprints
+== Publications
 
 #regular-entry(
   [
@@ -260,6 +260,25 @@
   ],
   [
     Sept 2026
+
+    #strong[Preprint]
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Pan-cancer discovery of clinical and genomic determinants of immune-related adverse events]
+
+    Ziad Bakouny, X Alex Guo, Rohan Walser, #strong[Feiyang Huang], et al.
+
+    #link("https://doi.org/10.1200/JCO.2026.44.16_suppl.11132")[10.1200\/JCO.2026.44.16\_suppl.11132] (Journal of Clinical Oncology 44(16\_suppl), 11132; ASCO 2026)
+
+  ],
+  [
+    June 2026
+
+    #strong[Abstract]
 
   ],
 )
@@ -276,10 +295,27 @@
   [
     Feb 2026
 
+    #strong[Preprint]
+
   ],
 )
 
-== Peer-Reviewed Publications
+#regular-entry(
+  [
+    #strong[Development of a computational model of SBS scores in critically ill children]
+
+    S Wu, B Pejic, S Roy, #strong[Feiyang Huang], et al.
+
+    #link("https://doi.org/10.1097/01.pcc.0001085444.27374.df")[10.1097\/01.pcc.0001085444.27374.df] (Pediatric Critical Care Medicine 25(11S), e87)
+
+  ],
+  [
+    Nov 2024
+
+    #strong[Abstract]
+
+  ],
+)
 
 #regular-entry(
   [
@@ -292,6 +328,8 @@
   ],
   [
     Apr 2022
+
+    #strong[Paper]
 
   ],
 )
@@ -308,6 +346,8 @@
   [
     Sept 2021
 
+    #strong[Paper]
+
   ],
 )
 
@@ -323,37 +363,7 @@
   [
     Oct 2019
 
-  ],
-)
-
-== Conference Abstracts
-
-#regular-entry(
-  [
-    #strong[Pan-cancer discovery of clinical and genomic determinants of immune-related adverse events]
-
-    Ziad Bakouny, X Alex Guo, Rohan Walser, #strong[Feiyang Huang], et al.
-
-    #link("https://doi.org/10.1200/JCO.2026.44.16_suppl.11132")[10.1200\/JCO.2026.44.16\_suppl.11132] (Journal of Clinical Oncology 44(16\_suppl), 11132; ASCO 2026)
-
-  ],
-  [
-    2026
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Development of a computational model of SBS scores in critically ill children]
-
-    S Wu, B Pejic, S Roy, #strong[Feiyang Huang], et al.
-
-    #link("https://doi.org/10.1097/01.pcc.0001085444.27374.df")[10.1097\/01.pcc.0001085444.27374.df] (Pediatric Critical Care Medicine 25(11S), e87)
-
-  ],
-  [
-    2024
+    #strong[Paper]
 
   ],
 )
