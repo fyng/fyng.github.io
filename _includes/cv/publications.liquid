@@ -1,6 +1,7 @@
 {% comment %}
   Local override of al_folio_cv cv/publications.liquid.
   Renders RenderCV PublicationEntry fields (title, authors, journal, date, doi/url)
+  plus our own `type` label (Paper, Preprint, Abstract),
   so the same _data/cv.yml drives both the web CV and the RenderCV PDF.
 {% endcomment %}
 
@@ -17,6 +18,9 @@
             <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">
               {{- pub_date | split: '-' | first -}}
             </span>
+          {% endif %}
+          {% if entry.type %}
+            <div class="mt-1 font-weight-bold">{{ entry.type }}</div>
           {% endif %}
         </div>
         <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
