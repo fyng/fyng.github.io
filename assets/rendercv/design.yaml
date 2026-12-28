@@ -66,6 +66,6 @@ design:
     top_note: "*Updated CURRENT_DATE*"
     # Start and end on separate lines keeps the date column narrow, so descriptions get the width.
     date_range: "START_DATE –\nEND_DATE"
-    # Title and its summary run on as one paragraph (presentations, teaching).
+    # Title and its summary run on as one paragraph (teaching).
     normal_entry:
       main_column: "**NAME** SUMMARY\nHIGHLIGHTS"
