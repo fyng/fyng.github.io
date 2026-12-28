@@ -153,100 +153,6 @@
   ],
 )
 
-== Research Experience
-
-#regular-entry(
-  [
-    #strong[Memorial Sloan Kettering Cancer Center], PhD Rotations
-
-    - #strong[Tansey Lab]: Bayesian active learning for nominating combination therapies from ex vivo drug screens.
-
-    - #strong[Chodera Lab]: Equivariant graph neural networks for small-molecule property prediction (#link("https://github.com/choderalab/mtenn")[mtenn]).
-
-    - #strong[CMO Innovation Lab]: Computational pipeline for bisulfite- and enzyme-based DNA methylation sequencing of tumors.
-
-    - #strong[Morris Lab]: BERT representation learning from tumor mutation profiles.
-
-  ],
-  [
-    Aug 2023 –
-
-    May 2024
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Johns Hopkins University, Fan Lab], Undergraduate Researcher
-
-    - Reference-free deconvolution of spot-based spatial transcriptomics using LDA topic modeling.
-
-    - Quantification of subcellular mRNA polarization using a torque framework.
-
-  ],
-  [
-    Jan 2021 –
-
-    May 2023
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Johns Hopkins University, Institute for NanoBioTechnology], Research Intern
-
-    #summary[Microfluidic chip platform for rapid (\<10 min) point-of-care PCR diagnostics.]
-
-  ],
-  [
-    May 2021 –
-
-    Aug 2021
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[National University of Singapore, Yu Lab], Research Intern
-
-    #summary[Lesion invasion depth prediction from endoscopic images using a CNN.]
-
-  ],
-  [
-    Nov 2019 –
-
-    Dec 2020
-
-  ],
-)
-
-== Honors and Awards
-
-#regular-entry(
-  [
-    #strong[NIH DEBUT Challenge, Healthcare Technologies for Low-Resource Settings Prize]
-
-  ],
-  [
-    2023
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[VentureWell e-Fest Prize]
-
-  ],
-  [
-    2023
-
-  ],
-)
-
 == Publications
 #metadata("skip-content-area")
 #block(
@@ -416,6 +322,100 @@
 
 #strong[Pending:] US 19\/240,058; Methods and devices for quantitatively estimating thrombomodulin
 
+== Honors and Awards
+
+#regular-entry(
+  [
+    #strong[NIH DEBUT Challenge, Healthcare Technologies for Low-Resource Settings Prize]
+
+  ],
+  [
+    2023
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[VentureWell e-Fest Prize]
+
+  ],
+  [
+    2023
+
+  ],
+)
+
+== Research Experience
+
+#regular-entry(
+  [
+    #strong[Memorial Sloan Kettering Cancer Center], PhD Rotations
+
+    - #strong[Tansey Lab]: Bayesian active learning for nominating combination therapies from ex vivo drug screens.
+
+    - #strong[Chodera Lab]: Equivariant graph neural networks for small-molecule property prediction (#link("https://github.com/choderalab/mtenn")[mtenn]).
+
+    - #strong[CMO Innovation Lab]: Computational pipeline for bisulfite- and enzyme-based DNA methylation sequencing of tumors.
+
+    - #strong[Morris Lab]: BERT representation learning from tumor mutation profiles.
+
+  ],
+  [
+    Aug 2023 –
+
+    May 2024
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Johns Hopkins University, Fan Lab], Undergraduate Researcher
+
+    - Reference-free deconvolution of spot-based spatial transcriptomics using LDA topic modeling.
+
+    - Quantification of subcellular mRNA polarization using a torque framework.
+
+  ],
+  [
+    Jan 2021 –
+
+    May 2023
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Johns Hopkins University, Institute for NanoBioTechnology], Research Intern
+
+    #summary[Microfluidic chip platform for rapid (\<10 min) point-of-care PCR diagnostics.]
+
+  ],
+  [
+    May 2021 –
+
+    Aug 2021
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[National University of Singapore, Yu Lab], Research Intern
+
+    #summary[Lesion invasion depth prediction from endoscopic images using a CNN.]
+
+  ],
+  [
+    Nov 2019 –
+
+    Dec 2020
+
+  ],
+)
+
 == Teaching
 
 #regular-entry(
@@ -425,34 +425,6 @@
   ],
   [
     Fall 2022
-
-  ],
-)
-
-== Leadership and Service
-
-#regular-entry(
-  [
-    #strong[Singapore Students' Association, Johns Hopkins University], President
-
-  ],
-  [
-    2021 –
-
-    2023
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Theta Tau Professional Engineering Fraternity, Johns Hopkins University], Member
-
-  ],
-  [
-    2020 –
-
-    2022
 
   ],
 )
@@ -514,7 +486,33 @@
   ],
 )
 
-== Other Experience
+== Leadership and Service
+
+#regular-entry(
+  [
+    #strong[Singapore Students' Association, Johns Hopkins University], President
+
+  ],
+  [
+    2021 –
+
+    2023
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Theta Tau Professional Engineering Fraternity, Johns Hopkins University], Member
+
+  ],
+  [
+    2020 –
+
+    2022
+
+  ],
+)
 
 #regular-entry(
   [
