@@ -248,125 +248,23 @@
 )
 
 == Publications
+#block(inset: (bottom: 0.7em / 2))[
+  #text(fill: rgb(112, 116, 128))[\* Equal contribution. Peer-reviewed papers unless marked as a preprint or an abstract.]
+]
 
-#regular-entry(
-  [
-    #strong[Population-Scale Precision Safety in Oncology Reveals Clinical and Genetic Determinants of Systemic Therapy Toxicity]
++ #block(breakable: false, inset: (bottom: 0.7em / 2))[Bakouny, Z.\*, Guo, X. A.\*, #strong[Huang, F.\*], Mohan, S.\*, Walser, R.\* et al., Tansey, W., Carrot-Zhang, J. & Reznik, E. Population-Scale Precision Safety in Oncology Reveals Clinical and Genetic Determinants of Systemic Therapy Toxicity. #strong[Preprint] at #emph[medRxiv] (#emph[2026]).]
 
-    Ziad Bakouny#sym.ast.basic#h(0pt, weak: true) , X Alex Guo#sym.ast.basic#h(0pt, weak: true) , #strong[Feiyang Huang#sym.ast.basic#h(0pt, weak: true) ], Saksham Mohan#sym.ast.basic#h(0pt, weak: true) , Rohan Walser#sym.ast.basic#h(0pt, weak: true) , et al., Wesley Tansey, Jian Carrot-Zhang, Ed Reznik
++ #block(breakable: false, inset: (bottom: 0.7em / 2))[Bakouny, Z., Guo, X. A., Walser, R., #strong[Huang, F.] et al. Pan-cancer discovery of clinical and genomic determinants of immune-related adverse events. #strong[Abstract] in #emph[J. Clin. Oncol.] #strong[44] (16\_suppl), 11132; ASCO (#emph[2026]).]
 
-    #link("https://www.medrxiv.org/content/10.64898/2026.09.16.26363259")[www.medrxiv.org\/content\/10.64898\/2026.09.16.26363259] (medRxiv; #sym.ast.basic#h(0pt, weak: true) equal contribution)
++ #block(breakable: false, inset: (bottom: 0.7em / 2))[Pichotta, K., White, J. B., Quinn, J. F., Markus, A., Tosh, C., De Mathelin, A., Coyne, E., #strong[Huang, F.] & Tansey, W. A Pan-Cancer Ex Vivo Drug Screen Atlas for Functional Precision Oncology. #strong[Preprint] at #emph[bioRxiv] (#emph[2026]).]
 
-  ],
-  [
-    Sept 2026
++ #block(breakable: false, inset: (bottom: 0.7em / 2))[Wu, S., Pejic, B., Roy, S., #strong[Huang, F.] et al. Development of a computational model of SBS scores in critically ill children. #strong[Abstract] in #emph[Pediatr. Crit. Care Med.] #strong[25] (11S), e87 (#emph[2024]).]
 
-    #strong[Preprint]
++ #block(breakable: false, inset: (bottom: 0.7em / 2))[Miller, B. F., #strong[Huang, F.], Atta, L., Sahoo, A. & Fan, J. Reference-free cell type deconvolution of multi-cellular pixel-resolution spatially resolved transcriptomics data. #emph[Nat. Commun.] #strong[13], 2339 (#emph[2022]).]
 
-  ],
-)
++ #block(breakable: false, inset: (bottom: 0.7em / 2))[Luo, X., Wang, J., Han, Z., Yu, Y., Chen, Z., #strong[Huang, F.] et al., Yu, H. Artificial intelligence-enhanced white-light colonoscopy with attention guidance predicts colorectal cancer invasion depth. #emph[Gastrointest. Endosc.] #strong[94], 627–638 (#emph[2021]).]
 
-#regular-entry(
-  [
-    #strong[Pan-cancer discovery of clinical and genomic determinants of immune-related adverse events]
-
-    Ziad Bakouny, X Alex Guo, Rohan Walser, #strong[Feiyang Huang], et al.
-
-    #link("https://doi.org/10.1200/JCO.2026.44.16_suppl.11132")[10.1200\/JCO.2026.44.16\_suppl.11132] (Journal of Clinical Oncology 44(16\_suppl), 11132; ASCO 2026)
-
-  ],
-  [
-    June 2026
-
-    #strong[Abstract]
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[A Pan-Cancer Ex Vivo Drug Screen Atlas for Functional Precision Oncology]
-
-    Karl Pichotta, Jessica B White, Jeffrey F Quinn, Anneliese Markus, Christopher Tosh, Antoine De Mathelin, Erin Coyne, #strong[Feiyang Huang], Wesley Tansey
-
-    #link("https://pmc.ncbi.nlm.nih.gov/articles/PMC12934811/")[pmc.ncbi.nlm.nih.gov\/articles\/PMC12934811] (bioRxiv)
-
-  ],
-  [
-    Feb 2026
-
-    #strong[Preprint]
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Development of a computational model of SBS scores in critically ill children]
-
-    S Wu, B Pejic, S Roy, #strong[Feiyang Huang], et al.
-
-    #link("https://doi.org/10.1097/01.pcc.0001085444.27374.df")[10.1097\/01.pcc.0001085444.27374.df] (Pediatric Critical Care Medicine 25(11S), e87)
-
-  ],
-  [
-    Nov 2024
-
-    #strong[Abstract]
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Reference-free cell type deconvolution of multi-cellular pixel-resolution spatially resolved transcriptomics data]
-
-    Brendan F Miller, #strong[Feiyang Huang], Lyla Atta, Arpan Sahoo, Jean Fan
-
-    #link("https://doi.org/10.1038/s41467-022-30033-z")[10.1038\/s41467-022-30033-z] (Nature Communications 13, 2339)
-
-  ],
-  [
-    Apr 2022
-
-    #strong[Paper]
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Artificial intelligence-enhanced white-light colonoscopy with attention guidance predicts colorectal cancer invasion depth]
-
-    Xiaobei Luo, Jiahao Wang, Zelong Han, Yang Yu, Zhenyu Chen, #strong[Feiyang Huang], et al., Hanry Yu
-
-    #link("https://doi.org/10.1016/j.gie.2021.03.936")[10.1016\/j.gie.2021.03.936] (Gastrointestinal Endoscopy 94(3), 627–638)
-
-  ],
-  [
-    Sept 2021
-
-    #strong[Paper]
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Roles and regulation of long noncoding RNAs in hepatocellular carcinoma]
-
-    Lee Jin Lim, Samuel YS Wong, #strong[Feiyang Huang], et al., Caroline G Lee
-
-    #link("https://doi.org/10.1158/0008-5472.CAN-19-0255")[10.1158\/0008-5472.CAN-19-0255] (Cancer Research 79(20), 5131–5139)
-
-  ],
-  [
-    Oct 2019
-
-    #strong[Paper]
-
-  ],
-)
++ #block(breakable: false, inset: (bottom: 0.7em / 2))[Lim, L. J., Wong, S. Y. S., #strong[Huang, F.] et al., Lee, C. G. Roles and regulation of long noncoding RNAs in hepatocellular carcinoma. #emph[Cancer Res.] #strong[79], 5131–5139 (#emph[2019]).]
 
 == Presentations
 
