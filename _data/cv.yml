@@ -22,12 +22,10 @@ cv:
       placeholder: English, Mandarin
       url:
 
-  # Section order and split follow common academic-CV practice: training and research
-  # first, then honors, then the scholarly record (publications, abstracts and
-  # posters together, then patents), then teaching and service, and non-research
-  # work last (work and entrepreneurship, then other). Every section lists newest
-  # first. The web page picks each section's template from its entry type
-  # (_includes/cv/render.liquid), so titles are free.
+  # Section order: training, then the scholarly record (publications, abstracts and posters
+  # together, then patents), honors, research, teaching, work, and leadership and service
+  # (military service included). Every section lists newest first. The web page picks each
+  # section's template from its entry type (_includes/cv/render.liquid), so titles are free.
   sections:
     Education:
       - institution: Weill Cornell Graduate School of Medical Sciences
@@ -46,40 +44,6 @@ cv:
         end_date: 2023-05
         highlights:
           - "GPA 3.96"
-
-    Research Experience:
-      - company: Memorial Sloan Kettering Cancer Center
-        position: PhD Rotations
-        start_date: 2023-08
-        end_date: 2024-05
-        highlights:
-          - "**Tansey Lab**: Bayesian active learning for nominating combination therapies from ex vivo drug screens."
-          - "**Chodera Lab**: Equivariant graph neural networks for small-molecule property prediction ([mtenn](https://github.com/choderalab/mtenn))."
-          - "**CMO Innovation Lab**: Computational pipeline for bisulfite- and enzyme-based DNA methylation sequencing of tumors."
-          - "**Morris Lab**: BERT representation learning from tumor mutation profiles."
-      - company: Johns Hopkins University, Fan Lab
-        position: Undergraduate Researcher
-        start_date: 2021-01
-        end_date: 2023-05
-        highlights:
-          - Reference-free deconvolution of spot-based spatial transcriptomics using LDA topic modeling.
-          - Quantification of subcellular mRNA polarization using a torque framework.
-      - company: Johns Hopkins University, Institute for NanoBioTechnology
-        position: Research Intern
-        start_date: 2021-05
-        end_date: 2021-08
-        summary: Microfluidic chip platform for rapid (<10 min) point-of-care PCR diagnostics.
-      - company: National University of Singapore, Yu Lab
-        position: Research Intern
-        start_date: 2019-11
-        end_date: 2020-12
-        summary: Lesion invasion depth prediction from endoscopic images using a CNN.
-
-    Honors and Awards:
-      - name: NIH DEBUT Challenge, Healthcare Technologies for Low-Resource Settings Prize
-        date: 2023
-      - name: VentureWell e-Fest Prize
-        date: 2023
 
     # Papers, preprints, conference abstracts and posters together, newest first. In
     # `authors`, bold marks me and \* marks equal contribution. Three keys are our own, not
@@ -209,20 +173,44 @@ cv:
       - label: Pending
         details: "US 19/240,058; Methods and devices for quantitatively estimating thrombomodulin"
 
+    Honors and Awards:
+      - name: NIH DEBUT Challenge, Healthcare Technologies for Low-Resource Settings Prize
+        date: 2023
+      - name: VentureWell e-Fest Prize
+        date: 2023
+
+    Research Experience:
+      - company: Memorial Sloan Kettering Cancer Center
+        position: PhD Rotations
+        start_date: 2023-08
+        end_date: 2024-05
+        highlights:
+          - "**Tansey Lab**: Bayesian active learning for nominating combination therapies from ex vivo drug screens."
+          - "**Chodera Lab**: Equivariant graph neural networks for small-molecule property prediction ([mtenn](https://github.com/choderalab/mtenn))."
+          - "**CMO Innovation Lab**: Computational pipeline for bisulfite- and enzyme-based DNA methylation sequencing of tumors."
+          - "**Morris Lab**: BERT representation learning from tumor mutation profiles."
+      - company: Johns Hopkins University, Fan Lab
+        position: Undergraduate Researcher
+        start_date: 2021-01
+        end_date: 2023-05
+        highlights:
+          - Reference-free deconvolution of spot-based spatial transcriptomics using LDA topic modeling.
+          - Quantification of subcellular mRNA polarization using a torque framework.
+      - company: Johns Hopkins University, Institute for NanoBioTechnology
+        position: Research Intern
+        start_date: 2021-05
+        end_date: 2021-08
+        summary: Microfluidic chip platform for rapid (<10 min) point-of-care PCR diagnostics.
+      - company: National University of Singapore, Yu Lab
+        position: Research Intern
+        start_date: 2019-11
+        end_date: 2020-12
+        summary: Lesion invasion depth prediction from endoscopic images using a CNN.
+
     Teaching:
       - name: Course Assistant, Mathematical Foundations for Computer Science
         date: Fall 2022
         summary: Johns Hopkins University
-
-    Leadership and Service:
-      - company: Singapore Students' Association, Johns Hopkins University
-        position: President
-        start_date: 2021
-        end_date: 2023
-      - company: Theta Tau Professional Engineering Fraternity, Johns Hopkins University
-        position: Member
-        start_date: 2020
-        end_date: 2022
 
     Work and Entrepreneurship Experience:
       - company: DioTeX Diagnostics
@@ -249,7 +237,15 @@ cv:
         highlights:
           - Built an internal work history search tool and automated release note generation.
 
-    Other Experience:
+    Leadership and Service:
+      - company: Singapore Students' Association, Johns Hopkins University
+        position: President
+        start_date: 2021
+        end_date: 2023
+      - company: Theta Tau Professional Engineering Fraternity, Johns Hopkins University
+        position: Member
+        start_date: 2020
+        end_date: 2022
       - company: Singapore Armed Forces
         position: 3rd Sergeant
         start_date: 2018-01
