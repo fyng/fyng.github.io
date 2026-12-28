@@ -69,6 +69,3 @@ design:
     # Title and its summary run on as one paragraph (presentations, teaching).
     normal_entry:
       main_column: "**NAME** SUMMARY\nHIGHLIGHTS"
-    # TYPE is the custom `type` key on publications in cv.yml (Paper, Preprint, Abstract).
-    publication_entry:
-      date_and_location_column: "DATE\n**TYPE**"

@@ -2,7 +2,7 @@
 # The PDF is rendered by RenderCV (https://docs.rendercv.com) in CI, using
 # assets/rendercv/{design,settings,locale}.yaml and the fonts in _data/fonts/.
 # Keep to RenderCV's schema: unknown keys fail validation, except inside entries, where a
-# custom key does nothing unless a template in design.yaml uses it.
+# custom key does nothing unless a template uses it.
 cv:
   name: Feiyang Huang
   headline: PhD Candidate, Computational Biology & Medicine
@@ -81,10 +81,13 @@ cv:
       - name: VentureWell e-Fest Prize
         date: 2023
 
-    # Bold marks me; \* marks equal contribution (noted on the entry it applies to).
-    # Papers, preprints and conference abstracts together, newest first. `type` (Paper,
-    # Preprint or Abstract) is our own key: it shows under the date in the PDF
-    # (design.yaml, publication_entry) and on the web page (_includes/cv/publications.liquid).
+    # Papers, preprints and conference abstracts together, newest first. In `authors`, bold
+    # marks me and \* marks equal contribution. Two keys are our own, not RenderCV's:
+    # `type` (Paper, Preprint or Abstract), and `citation_venue`, the venue as Nature prints
+    # it (abbreviated journal, bold volume, pages), used by the PDF only. The PDF's citation
+    # format is _data/classic/entries/PublicationEntry.j2.typ, and the note above the list
+    # is in _data/classic/SectionBeginning.j2.typ; the web page uses
+    # _includes/cv/publications.liquid.
     Publications:
       - title: Population-Scale Precision Safety in Oncology Reveals Clinical and Genetic Determinants of Systemic Therapy Toxicity
         type: Preprint
@@ -99,6 +102,7 @@ cv:
           - Jian Carrot-Zhang
           - Ed Reznik
         journal: "medRxiv; \\*equal contribution"
+        citation_venue: "*medRxiv*"
         date: 2026-09
         url: https://www.medrxiv.org/content/10.64898/2026.09.16.26363259
       - title: Pan-cancer discovery of clinical and genomic determinants of immune-related adverse events
@@ -110,6 +114,7 @@ cv:
           - "**Feiyang Huang**"
           - et al.
         journal: "Journal of Clinical Oncology 44(16_suppl), 11132; ASCO 2026"
+        citation_venue: "*J. Clin. Oncol.* **44** (16_suppl), 11132; ASCO"
         date: 2026-06
         doi: 10.1200/JCO.2026.44.16_suppl.11132
       - title: A Pan-Cancer Ex Vivo Drug Screen Atlas for Functional Precision Oncology
@@ -125,6 +130,7 @@ cv:
           - "**Feiyang Huang**"
           - Wesley Tansey
         journal: bioRxiv
+        citation_venue: "*bioRxiv*"
         date: 2026-02
         url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12934811/
       - title: Development of a computational model of SBS scores in critically ill children
@@ -136,6 +142,7 @@ cv:
           - "**Feiyang Huang**"
           - et al.
         journal: Pediatric Critical Care Medicine 25(11S), e87
+        citation_venue: "*Pediatr. Crit. Care Med.* **25** (11S), e87"
         date: 2024-11
         doi: 10.1097/01.pcc.0001085444.27374.df
       - title: Reference-free cell type deconvolution of multi-cellular pixel-resolution spatially resolved transcriptomics data
@@ -147,6 +154,7 @@ cv:
           - Arpan Sahoo
           - Jean Fan
         journal: Nature Communications 13, 2339
+        citation_venue: "*Nat. Commun.* **13**, 2339"
         date: 2022-04
         doi: 10.1038/s41467-022-30033-z
       - title: Artificial intelligence-enhanced white-light colonoscopy with attention guidance predicts colorectal cancer invasion depth
@@ -161,6 +169,7 @@ cv:
           - et al.
           - Hanry Yu
         journal: Gastrointestinal Endoscopy 94(3), 627–638
+        citation_venue: "*Gastrointest. Endosc.* **94**, 627–638"
         date: 2021-09
         doi: 10.1016/j.gie.2021.03.936
       - title: Roles and regulation of long noncoding RNAs in hepatocellular carcinoma
@@ -172,6 +181,7 @@ cv:
           - et al.
           - Caroline G Lee
         journal: Cancer Research 79(20), 5131–5139
+        citation_venue: "*Cancer Res.* **79**, 5131–5139"
         date: 2019-10
         doi: 10.1158/0008-5472.CAN-19-0255
 
