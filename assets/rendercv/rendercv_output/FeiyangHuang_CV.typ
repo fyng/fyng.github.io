@@ -6,7 +6,7 @@
   name: "Feiyang Huang",
   title: "Feiyang Huang - CV",
   footer: context { [#emph[Feiyang Huang · #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Updated Oct 2026] ],
+  top-note: [ #emph[Updated Dec 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "us-letter",
@@ -80,8 +80,8 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 10,
-    day: 27,
+    month: 12,
+    day: 28,
   ),
 )
 
@@ -150,6 +150,199 @@
   ],
   degree-column: [
     #strong[BS]
+  ],
+)
+
+== Publications
+#metadata("skip-content-area")
+#block(
+  sticky: true,
+  inset: (left: 0.2cm),
+  below: 0.7em / 2 + 0.5em,
+)[
+  #text(fill: rgb(112, 116, 128))[\* Equal contribution]
+]
+
+#block(
+  breakable: false,
+  width: 100%,
+  inset: (left: 0.2cm, right: 0.2cm),
+  below: 0.7em / 2 + 0.5em,
+)[
+  #set par(leading: 0.5em)
+  #counter("publication").step()
+  #grid(
+    columns: (1.4em, 1fr),
+    column-gutter: 0.2em,
+    align: left,
+    context counter("publication").display("1."),
+    [Bakouny, Z.\*, Guo, X. A.\*, #strong[Huang, F.\*], Mohan, S.\*, Walser, R.\* et al., Tansey, W., Carrot-Zhang, J. & Reznik, E. Population-Scale Precision Safety in Oncology Reveals Clinical and Genetic Determinants of Systemic Therapy Toxicity. #emph[medRxiv] (#emph[2026]).],
+  )
+]
+
+#block(
+  breakable: false,
+  width: 100%,
+  inset: (left: 0.2cm, right: 0.2cm),
+  below: 0.7em / 2 + 0.5em,
+)[
+  #set par(leading: 0.5em)
+  #counter("publication").step()
+  #grid(
+    columns: (1.4em, 1fr),
+    column-gutter: 0.2em,
+    align: left,
+    context counter("publication").display("1."),
+    [Bakouny, Z., Guo, X. A., Walser, R., #strong[Huang, F.] et al. Pan-cancer discovery of clinical and genomic determinants of immune-related adverse events. #emph[J. Clin. Oncol.] (Abstract) #strong[44] (16\_suppl), 11132; ASCO (#emph[2026]).],
+  )
+]
+
+#block(
+  breakable: false,
+  width: 100%,
+  inset: (left: 0.2cm, right: 0.2cm),
+  below: 0.7em / 2 + 0.5em,
+)[
+  #set par(leading: 0.5em)
+  #counter("publication").step()
+  #grid(
+    columns: (1.4em, 1fr),
+    column-gutter: 0.2em,
+    align: left,
+    context counter("publication").display("1."),
+    [Pichotta, K., White, J. B., Quinn, J. F., Markus, A., Tosh, C., De Mathelin, A., Coyne, E., #strong[Huang, F.] & Tansey, W. A Pan-Cancer Ex Vivo Drug Screen Atlas for Functional Precision Oncology. #emph[bioRxiv] (#emph[2026]).],
+  )
+]
+
+#block(
+  breakable: false,
+  width: 100%,
+  inset: (left: 0.2cm, right: 0.2cm),
+  below: 0.7em / 2 + 0.5em,
+)[
+  #set par(leading: 0.5em)
+  #counter("publication").step()
+  #grid(
+    columns: (1.4em, 1fr),
+    column-gutter: 0.2em,
+    align: left,
+    context counter("publication").display("1."),
+    [#strong[Huang, F.] OncoState: Learning patient states from clinical trajectories in cancer. #emph[45th Vincent du Vigneaud Research Symposium] (Poster), Weill Cornell Medicine, New York, NY (#emph[2026]).],
+  )
+]
+
+#block(
+  breakable: false,
+  width: 100%,
+  inset: (left: 0.2cm, right: 0.2cm),
+  below: 0.7em / 2 + 0.5em,
+)[
+  #set par(leading: 0.5em)
+  #counter("publication").step()
+  #grid(
+    columns: (1.4em, 1fr),
+    column-gutter: 0.2em,
+    align: left,
+    context counter("publication").display("1."),
+    [Wu, S., Pejic, B., Roy, S., #strong[Huang, F.] et al. Development of a computational model of SBS scores in critically ill children. #emph[Pediatr. Crit. Care Med.] (Abstract) #strong[25] (11S), e87 (#emph[2024]).],
+  )
+]
+
+#block(
+  breakable: false,
+  width: 100%,
+  inset: (left: 0.2cm, right: 0.2cm),
+  below: 0.7em / 2 + 0.5em,
+)[
+  #set par(leading: 0.5em)
+  #counter("publication").step()
+  #grid(
+    columns: (1.4em, 1fr),
+    column-gutter: 0.2em,
+    align: left,
+    context counter("publication").display("1."),
+    [#strong[Huang, F.] Towards point-of-care internal hemorrhage detection through a syndecan-1 lateral flow assay. #emph[Military Health System Research Symposium] (Poster), Kissimmee, FL (#emph[2022]).],
+  )
+]
+
+#block(
+  breakable: false,
+  width: 100%,
+  inset: (left: 0.2cm, right: 0.2cm),
+  below: 0.7em / 2 + 0.5em,
+)[
+  #set par(leading: 0.5em)
+  #counter("publication").step()
+  #grid(
+    columns: (1.4em, 1fr),
+    column-gutter: 0.2em,
+    align: left,
+    context counter("publication").display("1."),
+    [Miller, B. F., #strong[Huang, F.], Atta, L., Sahoo, A. & Fan, J. Reference-free cell type deconvolution of multi-cellular pixel-resolution spatially resolved transcriptomics data. #emph[Nat. Commun.] #strong[13], 2339 (#emph[2022]).],
+  )
+]
+
+#block(
+  breakable: false,
+  width: 100%,
+  inset: (left: 0.2cm, right: 0.2cm),
+  below: 0.7em / 2 + 0.5em,
+)[
+  #set par(leading: 0.5em)
+  #counter("publication").step()
+  #grid(
+    columns: (1.4em, 1fr),
+    column-gutter: 0.2em,
+    align: left,
+    context counter("publication").display("1."),
+    [Luo, X., Wang, J., Han, Z., Yu, Y., Chen, Z., #strong[Huang, F.] et al., Yu, H. Artificial intelligence-enhanced white-light colonoscopy with attention guidance predicts colorectal cancer invasion depth. #emph[Gastrointest. Endosc.] #strong[94], 627–638 (#emph[2021]).],
+  )
+]
+
+#block(
+  breakable: false,
+  width: 100%,
+  inset: (left: 0.2cm, right: 0.2cm),
+  below: 0.7em / 2 + 0.5em,
+)[
+  #set par(leading: 0.5em)
+  #counter("publication").step()
+  #grid(
+    columns: (1.4em, 1fr),
+    column-gutter: 0.2em,
+    align: left,
+    context counter("publication").display("1."),
+    [Lim, L. J., Wong, S. Y. S., #strong[Huang, F.] et al., Lee, C. G. Roles and regulation of long noncoding RNAs in hepatocellular carcinoma. #emph[Cancer Res.] #strong[79], 5131–5139 (#emph[2019]).],
+  )
+]
+
+== Patents
+
+#strong[Granted:] US 12,105,099 B2; Methods and devices for quantitatively estimating syndecan-1
+
+#strong[Pending:] US 19\/240,058; Methods and devices for quantitatively estimating thrombomodulin
+
+== Honors and Awards
+
+#regular-entry(
+  [
+    #strong[NIH DEBUT Challenge, Healthcare Technologies for Low-Resource Settings Prize]
+
+  ],
+  [
+    2023
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[VentureWell e-Fest Prize]
+
+  ],
+  [
+    2023
+
   ],
 )
 
@@ -223,171 +416,6 @@
   ],
 )
 
-== Honors and Awards
-
-#regular-entry(
-  [
-    #strong[NIH DEBUT Challenge, Healthcare Technologies for Low-Resource Settings Prize]
-
-  ],
-  [
-    2023
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[VentureWell e-Fest Prize]
-
-  ],
-  [
-    2023
-
-  ],
-)
-
-== Preprints
-
-#regular-entry(
-  [
-    #strong[Population-Scale Precision Safety in Oncology Reveals Clinical and Genetic Determinants of Systemic Therapy Toxicity]
-
-    Ziad Bakouny#sym.ast.basic#h(0pt, weak: true) , X Alex Guo#sym.ast.basic#h(0pt, weak: true) , #strong[Feiyang Huang#sym.ast.basic#h(0pt, weak: true) ], Saksham Mohan#sym.ast.basic#h(0pt, weak: true) , Rohan Walser#sym.ast.basic#h(0pt, weak: true) , et al., Wesley Tansey, Jian Carrot-Zhang, Ed Reznik
-
-    #link("https://www.medrxiv.org/content/10.64898/2026.09.16.26363259")[www.medrxiv.org\/content\/10.64898\/2026.09.16.26363259] (medRxiv; #sym.ast.basic#h(0pt, weak: true) equal contribution)
-
-  ],
-  [
-    Sept 2026
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[A Pan-Cancer Ex Vivo Drug Screen Atlas for Functional Precision Oncology]
-
-    Karl Pichotta, Jessica B White, Jeffrey F Quinn, Anneliese Markus, Christopher Tosh, Antoine De Mathelin, Erin Coyne, #strong[Feiyang Huang], Wesley Tansey
-
-    #link("https://pmc.ncbi.nlm.nih.gov/articles/PMC12934811/")[pmc.ncbi.nlm.nih.gov\/articles\/PMC12934811] (bioRxiv)
-
-  ],
-  [
-    Feb 2026
-
-  ],
-)
-
-== Peer-Reviewed Publications
-
-#regular-entry(
-  [
-    #strong[Reference-free cell type deconvolution of multi-cellular pixel-resolution spatially resolved transcriptomics data]
-
-    Brendan F Miller, #strong[Feiyang Huang], Lyla Atta, Arpan Sahoo, Jean Fan
-
-    #link("https://doi.org/10.1038/s41467-022-30033-z")[10.1038\/s41467-022-30033-z] (Nature Communications 13, 2339)
-
-  ],
-  [
-    Apr 2022
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Artificial intelligence-enhanced white-light colonoscopy with attention guidance predicts colorectal cancer invasion depth]
-
-    Xiaobei Luo, Jiahao Wang, Zelong Han, Yang Yu, Zhenyu Chen, #strong[Feiyang Huang], et al., Hanry Yu
-
-    #link("https://doi.org/10.1016/j.gie.2021.03.936")[10.1016\/j.gie.2021.03.936] (Gastrointestinal Endoscopy 94(3), 627–638)
-
-  ],
-  [
-    Sept 2021
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Roles and regulation of long noncoding RNAs in hepatocellular carcinoma]
-
-    Lee Jin Lim, Samuel YS Wong, #strong[Feiyang Huang], et al., Caroline G Lee
-
-    #link("https://doi.org/10.1158/0008-5472.CAN-19-0255")[10.1158\/0008-5472.CAN-19-0255] (Cancer Research 79(20), 5131–5139)
-
-  ],
-  [
-    Oct 2019
-
-  ],
-)
-
-== Conference Abstracts
-
-#regular-entry(
-  [
-    #strong[Pan-cancer discovery of clinical and genomic determinants of immune-related adverse events]
-
-    Ziad Bakouny, X Alex Guo, Rohan Walser, #strong[Feiyang Huang], et al.
-
-    #link("https://doi.org/10.1200/JCO.2026.44.16_suppl.11132")[10.1200\/JCO.2026.44.16\_suppl.11132] (Journal of Clinical Oncology 44(16\_suppl), 11132; ASCO 2026)
-
-  ],
-  [
-    2026
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Development of a computational model of SBS scores in critically ill children]
-
-    S Wu, B Pejic, S Roy, #strong[Feiyang Huang], et al.
-
-    #link("https://doi.org/10.1097/01.pcc.0001085444.27374.df")[10.1097\/01.pcc.0001085444.27374.df] (Pediatric Critical Care Medicine 25(11S), e87)
-
-  ],
-  [
-    2024
-
-  ],
-)
-
-== Presentations
-
-#regular-entry(
-  [
-    #strong[OncoState: Learning patient states from clinical trajectories in cancer] Poster. 45th Vincent du Vigneaud Research Symposium, Weill Cornell Medicine, New York, NY.
-
-  ],
-  [
-    2026
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Towards point-of-care internal hemorrhage detection through a syndecan-1 lateral flow assay] Oral presentation. Military Health System Research Symposium, Kissimmee, FL.
-
-  ],
-  [
-    2022
-
-  ],
-)
-
-== Patents
-
-#strong[Granted:] US 12,105,099 B2; Methods and devices for quantitatively estimating syndecan-1
-
-#strong[Pending:] US 19\/240,058; Methods and devices for quantitatively estimating thrombomodulin
-
 == Teaching
 
 #regular-entry(
@@ -397,34 +425,6 @@
   ],
   [
     Fall 2022
-
-  ],
-)
-
-== Leadership and Service
-
-#regular-entry(
-  [
-    #strong[Singapore Students' Association, Johns Hopkins University], President
-
-  ],
-  [
-    2021 –
-
-    2023
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Theta Tau Professional Engineering Fraternity, Johns Hopkins University], Member
-
-  ],
-  [
-    2020 –
-
-    2022
 
   ],
 )
@@ -486,7 +486,33 @@
   ],
 )
 
-== Other Experience
+== Leadership and Service
+
+#regular-entry(
+  [
+    #strong[Singapore Students' Association, Johns Hopkins University], President
+
+  ],
+  [
+    2021 –
+
+    2023
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Theta Tau Professional Engineering Fraternity, Johns Hopkins University], Member
+
+  ],
+  [
+    2020 –
+
+    2022
+
+  ],
+)
 
 #regular-entry(
   [
