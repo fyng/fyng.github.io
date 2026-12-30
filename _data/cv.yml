@@ -72,8 +72,8 @@ cv:
         start_date: 2024-06
         end_date: present
         highlights:
-          - "**OncoState**: EHR foundation model for learning patient state representation from multimodal clinical trajectories of cancer patients."
-          - "**MSK-Tox**: LLM-based extraction of treatment toxicity from more than 50,000 cancer patients. Machine learning risk modeling of treatment toxicity. Identification of germline variants in HLA associated with immune-related adverse events."
+          - "**OncoState**: Developed a transformer-based foundation model on multimodal clinical trajectories of 100,000 cancer patients, including treatments, labs and genomics. Currently developing a treatment recommender using offline reinforcement learning across cancer types and lines of therapy, and training a multi-institutional risk model with federated learning on OMOP data."
+          - "**MSK-Tox**: Built an LLM pipeline to extract six toxicities from the clinical notes of more than 50,000 cancer patients. Trained random survival forests to predict 1-year toxicity risk."
       - company: Memorial Sloan Kettering Cancer Center
         position: PhD Rotations
         start_date: 2023-08
