@@ -19,7 +19,7 @@ bundle exec jekyll serve   # http://localhost:4000
 | Bio, profile photo | `_pages/about.md`, `assets/img/headshot_1.jpeg` |
 | Publications | `_bibliography/papers.bib` (`selected={true}` shows on the home page) |
 | News | `_news/*.md` |
-| CV page / PDF | `_data/cv.yml`, `assets/pdf/FeiyangHuang_CV.pdf` |
+| CV (the tab opens the PDF, built from the YAML in CI) | `_data/cv.yml` → `assets/pdf/FeiyangHuang_CV.pdf` |
 | Social links | `_data/socials.yml` |
 | Site settings | `_config.yml` |
 | Design system (shared) | `design-system/` → [fyng/academic-design-system](https://github.com/fyng/academic-design-system) |

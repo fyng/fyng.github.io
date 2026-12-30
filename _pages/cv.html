@@ -1,0 +1,25 @@
+---
+# The CV tab opens the PDF itself, so there is one CV to maintain. The PDF is rendered
+# from _data/cv.yml in CI. A redirect rather than an embedded viewer: phones do not show
+# multi-page PDFs inside a page.
+layout: none
+permalink: /cv/
+title: CV
+nav: true
+nav_order: 5
+sitemap: false
+cv_pdf: /assets/pdf/FeiyangHuang_CV.pdf
+---
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CV | Feiyang Huang</title>
+    <link rel="canonical" href="{{ page.cv_pdf | absolute_url }}">
+    <meta http-equiv="refresh" content="0; url={{ page.cv_pdf | relative_url }}">
+  </head>
+  <body>
+    <p><a href="{{ page.cv_pdf | relative_url }}">Feiyang Huang's CV (PDF)</a></p>
+  </body>
+</html>

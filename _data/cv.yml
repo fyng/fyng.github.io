@@ -1,4 +1,4 @@
-# Single source for the CV page (/cv/) and the PDF (assets/pdf/FeiyangHuang_CV.pdf).
+# Single source for the CV, assets/pdf/FeiyangHuang_CV.pdf, which the CV tab (/cv/) opens.
 # The PDF is rendered by RenderCV (https://docs.rendercv.com) in CI, using
 # assets/rendercv/{design,settings,locale}.yaml and the fonts in _data/fonts/.
 # Keep to RenderCV's schema: unknown keys fail validation, except inside entries, where a
@@ -24,8 +24,7 @@ cv:
 
   # Section order: training, then the scholarly record (publications, abstracts and posters
   # together, then patents), honors, research, teaching, work, and leadership and service
-  # (military service included). Every section lists newest first. The web page picks each
-  # section's template from its entry type (_includes/cv/render.liquid), so titles are free.
+  # (military service included). Every section lists newest first.
   sections:
     Education:
       - institution: Weill Cornell Graduate School of Medical Sciences
@@ -48,11 +47,10 @@ cv:
     # Papers, preprints, conference abstracts and posters together, newest first. In
     # `authors`, bold marks me and \* marks equal contribution. Three keys are our own, not
     # RenderCV's. `type` (Abstract or Poster only) is printed after the venue.
-    # `citation_venue` (abbreviated as Nature does) and `citation_details` (volume in bold,
-    # pages; or the place) are used by the PDF only. The PDF's citation format is
+    # `citation_venue` is abbreviated as Nature does; `citation_details` is the volume in
+    # bold and pages, or the place. The citation format is
     # _data/classic/entries/PublicationEntry.j2.typ, and the note above the list is in
-    # _data/classic/SectionBeginning.j2.typ; the web page uses
-    # _includes/cv/publications.liquid.
+    # _data/classic/SectionBeginning.j2.typ.
     Publications:
       - title: Population-Scale Precision Safety in Oncology Reveals Clinical and Genetic Determinants of Systemic Therapy Toxicity
         authors:
