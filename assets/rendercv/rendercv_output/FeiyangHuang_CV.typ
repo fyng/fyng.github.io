@@ -27,16 +27,16 @@
   typography-line-spacing: 0.5em,
   typography-alignment: "left",
   typography-date-and-location-column-alignment: right,
-  typography-font-family-body: "IBM Plex Sans",
-  typography-font-family-name: "Instrument Serif",
-  typography-font-family-headline: "IBM Plex Sans",
-  typography-font-family-connections: "IBM Plex Sans",
-  typography-font-family-section-titles: "IBM Plex Sans",
-  typography-font-size-body: 9.3pt,
-  typography-font-size-name: 32pt,
-  typography-font-size-headline: 10pt,
-  typography-font-size-connections: 9pt,
-  typography-font-size-section-titles: 0.95em,
+  typography-font-family-body: "Libertinus Serif",
+  typography-font-family-name: "Libertinus Serif",
+  typography-font-family-headline: "Libertinus Serif",
+  typography-font-family-connections: "Libertinus Serif",
+  typography-font-family-section-titles: "Libertinus Serif",
+  typography-font-size-body: 10pt,
+  typography-font-size-name: 28pt,
+  typography-font-size-headline: 11.5pt,
+  typography-font-size-connections: 10pt,
+  typography-font-size-section-titles: 1.3em,
   typography-small-caps-name: false,
   typography-small-caps-headline: false,
   typography-small-caps-connections: false,
@@ -59,16 +59,16 @@
   header-connections-space-between-connections: 0.45cm,
   section-titles-type: "with_full_line",
   section-titles-line-thickness: 0.4pt,
-  section-titles-space-above: 0.4cm,
+  section-titles-space-above: 0.45cm,
   section-titles-space-below: 0.2cm,
   sections-allow-page-break: true,
   sections-space-between-text-based-entries: 0.3em,
   sections-space-between-regular-entries: 0.7em,
-  entries-date-and-location-width: 2.1cm,
+  entries-date-and-location-width: 3.3cm,
   entries-side-space: 0.2cm,
   entries-space-between-columns: 0.1cm,
   entries-allow-page-break: false,
-  entries-short-second-row: true,
+  entries-short-second-row: false,
   entries-degree-width: 1cm,
   entries-summary-space-left: 0cm,
   entries-summary-space-above: 0cm,
@@ -94,7 +94,7 @@
   ],
   [
     #set par(spacing: 0.3cm)
-    #set text(fill: rgb(112, 116, 128), font: "IBM Plex Sans", size: 9pt)
+    #set text(fill: rgb(112, 116, 128), font: "Libertinus Serif", size: 10pt)
     #text(size: 12pt)[
       #link("mailto:feh4005@med.cornell.edu", icon: false, if-underline: false, if-color: false)[#fa-icon("envelope")]#h(0.3cm)
       #link("https://scholar.google.com/citations?user=MFllmkIAAAAJ", icon: false, if-underline: false, if-color: false)[#fa-icon("graduation-cap")]#h(0.3cm)
@@ -113,45 +113,47 @@
 
 == Education
 
-#education-entry(
-  [
-    #strong[Weill Cornell Graduate School of Medical Sciences], Tri-Institutional PhD Program in Computational Biology & Medicine
+#block(
+  breakable: false,
+  width: 100%,
+  below: 0.7em + 0.5em,
+)[
+  #set par(leading: 0.5em, spacing: 0.5em)
+  #grid(
+    columns: (1fr, auto),
+    column-gutter: 0.4cm,
+    row-gutter: 0.5em,
+    align: (left, right),
+    [#strong[Weill Cornell Graduate School of Medical Sciences]], [New York, NY],
+    text(size: 0.94em)[
+      PhD Candidate in Computational Biology & Medicine, Tri-Institutional PhD Program
 
-    - Advisor: Wesley Tansey, Memorial Sloan Kettering Cancer Center
+      Advised by Wesley Tansey, Memorial Sloan Kettering Cancer Center
+    ],
+    text(size: 0.94em)[2023 – Present],
+  )
+  #v(0.35em)
+  Topics: EHR foundation model, drug-related adverse events, treatment selection, oncology
+]
 
-  ],
-  [
-    New York, NY
-
-    Aug 2023 –
-
-    present
-
-  ],
-  degree-column: [
-    #strong[PhD]
-  ],
-)
-
-#education-entry(
-  [
-    #strong[Johns Hopkins University], Computer Science and Biomedical Engineering
-
-    - GPA 3.96
-
-  ],
-  [
-    Baltimore, MD
-
-    Sept 2020 –
-
-    May 2023
-
-  ],
-  degree-column: [
-    #strong[BS]
-  ],
-)
+#block(
+  breakable: false,
+  width: 100%,
+  below: 0.7em + 0.5em,
+)[
+  #set par(leading: 0.5em, spacing: 0.5em)
+  #grid(
+    columns: (1fr, auto),
+    column-gutter: 0.4cm,
+    row-gutter: 0.5em,
+    align: (left, right),
+    [#strong[Johns Hopkins University]], [Baltimore, MD],
+    text(size: 0.94em)[
+      BS in Computer Science and Biomedical Engineering, GPA 3.96
+    ],
+    text(size: 0.94em)[2020 – 2023],
+  )
+]
 
 == Publications
 #metadata("skip-content-area")
@@ -333,6 +335,8 @@
     2023
 
   ],
+  main-column-second-row: [
+  ],
 )
 
 #regular-entry(
@@ -344,6 +348,8 @@
     2023
 
   ],
+  main-column-second-row: [
+  ],
 )
 
 == Research Experience
@@ -352,6 +358,12 @@
   [
     #strong[Memorial Sloan Kettering Cancer Center], PhD Rotations
 
+  ],
+  [
+    Aug 2023 – May 2024
+
+  ],
+  main-column-second-row: [
     - #strong[Tansey Lab]: Bayesian active learning for nominating combination therapies from ex vivo drug screens.
 
     - #strong[Chodera Lab]: Equivariant graph neural networks for small-molecule property prediction (#link("https://github.com/choderalab/mtenn")[mtenn]).
@@ -361,27 +373,21 @@
     - #strong[Morris Lab]: BERT representation learning from tumor mutation profiles.
 
   ],
-  [
-    Aug 2023 –
-
-    May 2024
-
-  ],
 )
 
 #regular-entry(
   [
     #strong[Johns Hopkins University, Fan Lab], Undergraduate Researcher
 
+  ],
+  [
+    Jan 2021 – May 2023
+
+  ],
+  main-column-second-row: [
     - Reference-free deconvolution of spot-based spatial transcriptomics using LDA topic modeling.
 
     - Quantification of subcellular mRNA polarization using a torque framework.
-
-  ],
-  [
-    Jan 2021 –
-
-    May 2023
 
   ],
 )
@@ -390,13 +396,13 @@
   [
     #strong[Johns Hopkins University, Institute for NanoBioTechnology], Research Intern
 
-    #summary[Microfluidic chip platform for rapid (\<10 min) point-of-care PCR diagnostics.]
-
   ],
   [
-    May 2021 –
+    May 2021 – Aug 2021
 
-    Aug 2021
+  ],
+  main-column-second-row: [
+    #summary[Microfluidic chip platform for rapid (\<10 min) point-of-care PCR diagnostics.]
 
   ],
 )
@@ -405,13 +411,13 @@
   [
     #strong[National University of Singapore, Yu Lab], Research Intern
 
-    #summary[Lesion invasion depth prediction from endoscopic images using a CNN.]
-
   ],
   [
-    Nov 2019 –
+    Nov 2019 – Dec 2020
 
-    Dec 2020
+  ],
+  main-column-second-row: [
+    #summary[Lesion invasion depth prediction from endoscopic images using a CNN.]
 
   ],
 )
@@ -420,11 +426,15 @@
 
 #regular-entry(
   [
-    #strong[Course Assistant, Mathematical Foundations for Computer Science] Johns Hopkins University
+    #strong[Course Assistant, Mathematical Foundations for Computer Science]
 
   ],
   [
     Fall 2022
+
+  ],
+  main-column-second-row: [
+    #summary[Johns Hopkins University]
 
   ],
 )
@@ -435,15 +445,15 @@
   [
     #strong[DioTeX Diagnostics], Co-Founder
 
+  ],
+  [
+    Nov 2020 – Aug 2023
+
+  ],
+  main-column-second-row: [
     - Developed a lateral flow test for internal hemorrhage.
 
     - Raised over \$60,000 in nondilutive funding.
-
-  ],
-  [
-    Nov 2020 –
-
-    Aug 2023
 
   ],
 )
@@ -452,6 +462,12 @@
   [
     #strong[BME Design Team], Team Leader
 
+  ],
+  [
+    Aug 2022 – May 2023
+
+  ],
+  main-column-second-row: [
     - Developed a continuous monitoring solution using accelerometry and vitals for sedative dosage adjustment in the pediatric ICU.
 
     - Led a team of 7 undergraduates and managed the project.
@@ -463,25 +479,19 @@
     - Interviewed 20 clinicians for needs discovery.
 
   ],
-  [
-    Aug 2022 –
-
-    May 2023
-
-  ],
 )
 
 #regular-entry(
   [
     #strong[Hologic], Software Engineering Intern
 
-    - Built an internal work history search tool and automated release note generation.
-
   ],
   [
-    May 2022 –
+    May 2022 – Aug 2022
 
-    Aug 2022
+  ],
+  main-column-second-row: [
+    - Built an internal work history search tool and automated release note generation.
 
   ],
 )
@@ -494,10 +504,10 @@
 
   ],
   [
-    2021 –
+    2021 – 2023
 
-    2023
-
+  ],
+  main-column-second-row: [
   ],
 )
 
@@ -507,10 +517,10 @@
 
   ],
   [
-    2020 –
+    2020 – 2022
 
-    2022
-
+  ],
+  main-column-second-row: [
   ],
 )
 
@@ -518,13 +528,13 @@
   [
     #strong[Singapore Armed Forces], 3rd Sergeant
 
-    - Led a detachment of 3 soldiers and co-supervised daily training for 15 soldiers.
-
   ],
   [
-    Jan 2018 –
+    Jan 2018 – Oct 2019
 
-    Oct 2019
+  ],
+  main-column-second-row: [
+    - Led a detachment of 3 soldiers and co-supervised daily training for 15 soldiers.
 
   ],
 )
