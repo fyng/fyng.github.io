@@ -6,7 +6,8 @@ settings:
     design: ../assets/rendercv/design.yaml
     locale: ../assets/rendercv/locale.yaml
     output_folder: ../assets/rendercv/rendercv_output
-    typst_path: ../assets/rendercv/rendercv_output/FeiyangHuang_CV.typ
+    # Typst can only read files in the folder of the .typ file: here, the .bib and .csl files
+    typst_path: ../_bibliography/FeiyangHuang_CV.typ
     pdf_path: ../assets/pdf/FeiyangHuang_CV.pdf
     dont_generate_markdown: true
     dont_generate_html: true

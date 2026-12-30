@@ -423,6 +423,8 @@ filtered_bibtex_keywords:
     poster,
     preview,
     selected,
+    seniorauthors,
+    shortjournal,
     slides,
     supp,
     video,

@@ -17,7 +17,7 @@ bundle exec jekyll serve   # http://localhost:4000
 | What | File |
 | --- | --- |
 | Bio, profile photo | `_pages/about.md`, `assets/img/headshot_1.jpeg` |
-| Publications | `_bibliography/papers.bib` (`selected={true}` shows on the home page) |
+| Publications | `_bibliography/papers.bib` (`selected={true}` shows on the home page); the CV lists these too, plus the abstracts and posters in `_bibliography/cv.bib` |
 | News | `_news/*.md` |
 | CV (the tab opens the PDF, built from the YAML in CI) | `_data/cv.yml` → `assets/pdf/FeiyangHuang_CV.pdf` |
 | Social links | `_data/socials.yml` |
