@@ -1,6 +1,6 @@
 # Single source for the CV, assets/pdf/FeiyangHuang_CV.pdf, which the CV tab (/cv/) opens.
 # The PDF is rendered by RenderCV (https://docs.rendercv.com) in CI, using
-# assets/rendercv/{design,settings,locale}.yaml and the fonts in _data/fonts/.
+# assets/rendercv/{design,settings,locale}.yaml and the templates in _data/classic/.
 # Keep to RenderCV's schema: unknown keys fail validation, except inside entries, where a
 # custom key does nothing unless a template uses it.
 cv:
@@ -26,23 +26,26 @@ cv:
   # together, then patents), honors, research, teaching, work, and leadership and service
   # (military service included). Every section lists newest first.
   sections:
+    # Laid out by _data/classic/entries/EducationEntry.j2.typ: "DEGREE in AREA, SUMMARY" under
+    # the institution, then each highlight on a line of its own, then `topics` (our own key).
     Education:
       - institution: Weill Cornell Graduate School of Medical Sciences
-        area: Tri-Institutional PhD Program in Computational Biology & Medicine
-        degree: PhD
+        degree: PhD Candidate
+        area: Computational Biology & Medicine
+        summary: Tri-Institutional PhD Program
         location: New York, NY
-        start_date: 2023-08
+        start_date: 2023
         end_date: present
         highlights:
-          - "Advisor: Wesley Tansey, Memorial Sloan Kettering Cancer Center"
+          - Advised by Wesley Tansey, Memorial Sloan Kettering Cancer Center
+        topics: EHR foundation model, drug-related adverse events, treatment selection, oncology
       - institution: Johns Hopkins University
-        area: Computer Science and Biomedical Engineering
         degree: BS
+        area: Computer Science and Biomedical Engineering
+        summary: GPA 3.96
         location: Baltimore, MD
-        start_date: 2020-09
-        end_date: 2023-05
-        highlights:
-          - "GPA 3.96"
+        start_date: 2020
+        end_date: 2023
 
     # Papers, preprints, conference abstracts and posters together, newest first. In
     # `authors`, bold marks me and \* marks equal contribution. Three keys are our own, not

@@ -1,5 +1,6 @@
-# Matches the website: Instrument Serif name, IBM Plex Sans body, Prussian-blue accents.
-# Fonts live in _data/fonts/ (RenderCV loads a `fonts` folder next to the input file).
+# Set in Libertinus Serif throughout, with small-caps section titles; the Prussian-blue
+# accent is the website's. Typst has Libertinus built in, so no font files are needed (to
+# use another font, put its files in _data/fonts/, which RenderCV loads).
 # Options: https://docs.rendercv.com/user_guide/yaml_input_structure/design/
 design:
   theme: classic
@@ -24,17 +25,17 @@ design:
     line_spacing: 0.5em
     alignment: left
     font_family:
-      body: IBM Plex Sans
-      name: Instrument Serif
-      headline: IBM Plex Sans
-      connections: IBM Plex Sans
-      section_titles: IBM Plex Sans
+      body: Libertinus Serif
+      name: Libertinus Serif
+      headline: Libertinus Serif
+      connections: Libertinus Serif
+      section_titles: Libertinus Serif
     font_size:
-      body: 9.3pt
-      name: 32pt
-      headline: 10pt
-      connections: 9pt
-      section_titles: 0.95em
+      body: 10pt
+      name: 28pt
+      headline: 11.5pt
+      connections: 10pt
+      section_titles: 1.3em
     small_caps:
       section_titles: true
     bold:
@@ -54,18 +55,17 @@ design:
   section_titles:
     type: with_full_line
     line_thickness: 0.4pt
-    space_above: 0.4cm
+    space_above: 0.45cm
     space_below: 0.2cm
   sections:
     show_time_spans_in: []
     space_between_regular_entries: 0.7em
   entries:
-    date_and_location_width: 2.1cm
+    date_and_location_width: 3.3cm
+    short_second_row: false # bullets run the full width, under the date
   templates:
     footer: "*NAME · PAGE_NUMBER/TOTAL_PAGES*"
     top_note: "*Updated CURRENT_DATE*"
-    # Start and end on separate lines keeps the date column narrow, so descriptions get the width.
-    date_range: "START_DATE –\nEND_DATE"
-    # Title and its summary run on as one paragraph (teaching).
-    normal_entry:
-      main_column: "**NAME** SUMMARY\nHIGHLIGHTS"
+    date_range: "START_DATE – END_DATE"
+    # Education is laid out by _data/classic/entries/EducationEntry.j2.typ, which takes only
+    # the location and date from here.
