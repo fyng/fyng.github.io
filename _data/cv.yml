@@ -34,8 +34,7 @@ cv:
         area: Computational Biology & Medicine
         summary: Tri-Institutional PhD Program
         location: New York, NY
-        start_date: 2023
-        end_date: present
+        date: "2023 – expected May 2028"
         highlights:
           - Advised by Wesley Tansey, Memorial Sloan Kettering Cancer Center
         topics: EHR foundation model, drug-related adverse events, treatment selection, oncology
@@ -68,6 +67,13 @@ cv:
         date: 2023
 
     Research Experience:
+      - company: Memorial Sloan Kettering Cancer Center, Tansey Lab
+        position: PhD Candidate
+        start_date: 2024-06
+        end_date: present
+        highlights:
+          - "**OncoState**: EHR foundation model for learning patient state representation from multimodal clinical trajectories of cancer patients."
+          - "**MSK-Tox**: LLM-based extraction of treatment toxicity from more than 50,000 cancer patients. Machine learning risk modeling of treatment toxicity. Identification of germline variants in HLA associated with immune-related adverse events."
       - company: Memorial Sloan Kettering Cancer Center
         position: PhD Rotations
         start_date: 2023-08
